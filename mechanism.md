@@ -49,14 +49,14 @@ google-cloud-vision - artifact is necessary for detecting labels.
 ## Deployed to GAE:
 The following screenshots show how the application has been deployed to the Google App Engine.
 1) Right-click on the project in Eclipse IDE and select 'Deploy to App Engine Standard'
-![Screen Shot 2021-04-14 at 7 20 08 PM](https://user-images.githubusercontent.com/65356966/114804678-8b9cf600-9d56-11eb-980a-f114fb534917.png)
+![Screen Shot 2021-04-14 at 7 20 08 PM](https://user-images.githubusercontent.com/41795172/114840383-9b82fd00-9d8b-11eb-9609-38ceed8bb808.jpeg)
 
 2) Select the project that has been created for label extraction which you already created one to enable Vision API in Google Cloud Platform.
 
-![Screen Shot 2021-04-14 at 7 20 17 PM](https://user-images.githubusercontent.com/65356966/114804703-948dc780-9d56-11eb-88df-baad00ef185d.png)
+![Screen Shot 2021-04-14 at 7 20 17 PM](https://user-images.githubusercontent.com/41795172/114840430-a8075580-9d8b-11eb-8f97-4e05743196bb.jpeg)
 
 3) Once the deployment is success, the Eclipse IDE console states: 'Deployed service [default] to: {URL}' which will be our URL.
 
-![Screen Shot 2021-04-14 at 7 19 22 PM](https://user-images.githubusercontent.com/65356966/114804723-9ce60280-9d56-11eb-8ba0-fe86fade6206.png)
+![Screen Shot 2021-04-14 at 7 19 22 PM](https://user-images.githubusercontent.com/41795172/114840499-b81f3500-9d8b-11eb-9751-086bbb0aa71b.jpeg)
 
 
